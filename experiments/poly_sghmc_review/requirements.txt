@@ -1,0 +1,9 @@
+numpy==2.0.2
+scipy==1.13.1
+jax==0.4.30
+jaxlib==0.4.30
+jax-cuda12-plugin==0.4.30
+jax-cuda12-pjrt==0.4.30
+scikit-learn==1.6.1
+matplotlib==3.9.4
+ml_dtypes==0.5.1

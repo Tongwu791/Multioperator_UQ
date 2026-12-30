@@ -1,0 +1,14 @@
+{
+  "A": {
+    "max_rel_same_input": 1.666910179256034e-15,
+    "different_coords_cast_back": 0,
+    "clipped": 2400
+  },
+  "B": {
+    "max_rel_same_input": 1.666910179256034e-15,
+    "different_coords_cast_back": 0,
+    "clipped": 2400
+  },
+  "max_theta_delta": 0.0,
+  "same_retained_samples": true
+}
